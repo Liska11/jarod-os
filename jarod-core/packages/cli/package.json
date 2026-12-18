@@ -23,11 +23,11 @@
     "@jarod/plugin-rag": "workspace:*",
     "@jarod/plugin-scheduler": "workspace:*",
     "@jarod/plugin-storage": "workspace:*",
-    "tsx": "^4.21.0",
+    "tsx": "^4.23.16",
     "@jarod/bridge": "workspace:*"
   },
   "devDependencies": {
-    "@agentclientprotocol/sdk": "1.5.0",
-    "@modelcontextprotocol/client": "2.2.0"
+    "@agentclientprotocol/sdk": "2.15.0",
+    "@modelcontextprotocol/client": "2.5.0"
   }
 }
